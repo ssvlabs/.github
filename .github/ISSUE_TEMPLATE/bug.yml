@@ -1,0 +1,40 @@
+name: Bug report
+description: Something does not work as expected.
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!WARNING]
+        > **Security vulnerability?** Do not open an issue. Follow [SECURITY.md](https://github.com/ssvlabs/.github/blob/main/SECURITY.md) to report it privately.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Describe the problem. Include error messages and logs.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See ...
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: URL, version, network (mainnet, testnet) or environment.
+  - type: textarea
+    id: context
+    attributes:
+      label: More context
+      description: Screenshots, links, and where the report came from (for example, a Discord thread).
